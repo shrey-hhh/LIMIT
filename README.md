@@ -70,7 +70,7 @@ xvfb-run -a python -m unittest -v
 
 ## Verification
 
-The included `validation.txt` records the actual local test run. The suite covers analytical reference cases, dimensional mismatch, parser rejection, singularities, narrow/disconnected regions, tangencies, objective benchmarks, distributions, CLI/export and desktop integration. GUI tests use Linux Xvfb; Windows/macOS execution is not independently verified. `benchmarks.json` records reproducible reference comparisons. GitHub Actions is configured to run tests on Linux, Windows and macOS after the repository is published; remote CI has not run yet.
+The included `validation.txt` records the actual local test run. The suite covers analytical reference cases, dimensional mismatch, parser rejection, singularities, narrow/disconnected regions, tangencies, objective benchmarks, distributions, CLI/export and desktop integration. GUI tests use Linux Xvfb; Windows/macOS execution is not independently verified. `benchmarks.json` records reproducible reference comparisons. GitHub Actions is configured to run tests on Linux, Windows and macOS. See the repository's Actions tab for remote CI status.
 
 ## Source layout
 
@@ -78,4 +78,4 @@ The included `validation.txt` records the actual local test run. The suite cover
 
 ## GitHub
 
-This repository is the publication destination for LIMIT 1.0. The documentation and local validation records are included. Source publication and remote CI verification are tracked separately. Independent engineering review remains outstanding.
+The complete LIMIT 1.0 source, launchers, local validation records, and automated test workflow are published in this repository. Download the source from Code → Download ZIP, or clone the repository. Do not commit `.venv`, caches, or private files. Independent engineering review and Windows-native graphical testing remain outstanding.
