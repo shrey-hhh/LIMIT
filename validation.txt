@@ -1,0 +1,55 @@
+test_analysis_all_presets (test_gui.GUI.test_analysis_all_presets) ... ok
+test_invalid_model (test_gui.GUI.test_invalid_model) ... ok
+test_inverse_workflow (test_gui.GUI.test_inverse_workflow) ... ok
+test_new_and_edit (test_gui.GUI.test_new_and_edit) ... ok
+test_circle (test_limit.Tests.test_circle) ... ok
+test_electrical (test_limit.Tests.test_electrical) ... ok
+test_grid (test_limit.Tests.test_grid) ... ok
+test_invalid (test_limit.Tests.test_invalid) ... ok
+test_parser (test_limit.Tests.test_parser) ... ok
+test_reproducible (test_limit.Tests.test_reproducible) ... ok
+test_sensitivity (test_limit.Tests.test_sensitivity) ... ok
+test_spring (test_limit.Tests.test_spring) ... ok
+test_thermal (test_limit.Tests.test_thermal) ... ok
+test_add_mismatch (test_professional.Dimensions.test_add_mismatch) ... ok
+test_dimensionless_log (test_professional.Dimensions.test_dimensionless_log) ... ok
+test_legacy (test_professional.Dimensions.test_legacy) ... ok
+test_limit_mismatch (test_professional.Dimensions.test_limit_mismatch) ... ok
+test_partial_units (test_professional.Dimensions.test_partial_units) ... ok
+test_presets (test_professional.Dimensions.test_presets) ... ok
+test_units (test_professional.Dimensions.test_units) ... ok
+test_candidate_uncertainty (test_professional.IntervalTests.test_candidate_uncertainty) ... ok
+test_disk_analytic (test_professional.IntervalTests.test_disk_analytic) ... ok
+test_enclosure_random_audit (test_professional.IntervalTests.test_enclosure_random_audit) ... ok
+test_exact_constant_equality (test_professional.IntervalTests.test_exact_constant_equality) ... ok
+test_narrow_disconnected (test_professional.IntervalTests.test_narrow_disconnected) ... ok
+test_negative_sqrt (test_professional.IntervalTests.test_negative_sqrt) ... ok
+test_objective_disconnected (test_professional.IntervalTests.test_objective_disconnected) ... ok
+test_objective_disk (test_professional.IntervalTests.test_objective_disk) ... ok
+test_singularity_unresolved (test_professional.IntervalTests.test_singularity_unresolved) ... ok
+test_tangent (test_professional.IntervalTests.test_tangent) ... ok
+test_trig (test_professional.IntervalTests.test_trig) ... ok
+test_unsupported_function (test_professional.IntervalTests.test_unsupported_function) ... ok
+test_cli (test_professional.NumericalAndWorkflow.test_cli) ... ok
+test_fixed_axes_cli (test_professional.NumericalAndWorkflow.test_fixed_axes_cli) ... ok
+test_fixed_distribution (test_professional.NumericalAndWorkflow.test_fixed_distribution) ... ok
+test_garden_optimum (test_professional.NumericalAndWorkflow.test_garden_optimum) ... ok
+test_rc_analytical (test_professional.NumericalAndWorkflow.test_rc_analytical) ... ok
+test_schema (test_professional.NumericalAndWorkflow.test_schema) ... ok
+test_serialization (test_professional.NumericalAndWorkflow.test_serialization) ... ok
+test_syntax (test_professional.NumericalAndWorkflow.test_syntax) ... ok
+test_triangular (test_professional.NumericalAndWorkflow.test_triangular) ... ok
+test_all_models (test_release.ReleaseTests.test_all_models) ... ok
+test_fixed_axis (test_release.ReleaseTests.test_fixed_axis) ... ok
+test_flow (test_release.ReleaseTests.test_flow) ... ok
+test_infeasible (test_release.ReleaseTests.test_infeasible) ... ok
+test_inverse_circle (test_release.ReleaseTests.test_inverse_circle) ... ok
+test_inverse_objective (test_release.ReleaseTests.test_inverse_objective) ... ok
+test_mixing (test_release.ReleaseTests.test_mixing) ... ok
+test_override (test_release.ReleaseTests.test_override) ... ok
+test_pole (test_release.ReleaseTests.test_pole) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 4.660s
+
+OK
